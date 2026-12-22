@@ -3,5 +3,5 @@ background{
 }
 div{
     display : flex;
-    justify-content: baseline;
+    justify-content: center;
 }
